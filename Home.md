@@ -14,7 +14,9 @@ Le BAVAR est un pojet radioamateur d'écoute de balise radioamateur, dans le but
 Ce projet est mené par le club radioamateur F8KGL (Vauréal Amitié Radio)
 
 ## POC
-[Chaîne radio](https://github.com/f8kgl/bavar/wiki/POC-Cha%C3%AEne-radio)
+[Chaîne radio](https://github.com/f8kgl/bavar/wiki/POC-Cha%C3%AEne-radio)  
+[FPGA SoC](https://github.com/f8kgl/bavar/wiki/POC-Cha%C3%AEne-radio)
+[Recup épave de TRX]()
 
 ## Specifications
 
