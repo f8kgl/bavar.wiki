@@ -1,6 +1,6 @@
 # Welcome to the bavar wiki!
 
-##Introduction
+## Introduction
 
 *English*  
 
@@ -13,10 +13,10 @@ Le BAVAR est un pojet radioamateur d'écoute de balise radioamateur, dans le but
 
 Ce projet est mené par le club radioamateur F8KGL (Vauréal Amitié Radio)
 
-##POC
+## POC
+[Chaîne radio](https://github.com/f8kgl/bavar/wiki/POC-Cha%C3%AEne-radio)
 
-
-##Specifications
+## Specifications
 
 
 
