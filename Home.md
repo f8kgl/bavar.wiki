@@ -15,8 +15,8 @@ Ce projet est mené par le club radioamateur F8KGL (Vauréal Amitié Radio)
 
 ## POC
 [Chaîne radio](https://github.com/f8kgl/bavar/wiki/POC-Cha%C3%AEne-radio)  
-[FPGA SoC](https://github.com/f8kgl/bavar/wiki/POC-Cha%C3%AEne-radio)
-[Recup épave de TRX]()
+[FPGA SoC](https://github.com/f8kgl/bavar/wiki/POC-FPGA-Soc)  
+[Recup épave de TRX](https://github.com/f8kgl/bavar/wiki/POC-R%C3%A9cup%C3%A9ration-d'une-%C3%A9pave-de-TRX)
 
 ## Specifications
 
