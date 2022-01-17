@@ -1,0 +1,25 @@
+# Welcome to the bavar wiki!
+
+##Introduction
+
+*English*  
+
+BAVAR is an ham radio project of listening beacon on amateur radio band. The objective is to record signal level, and trying to make a correlation with propagation forecast.
+
+This project is led by ham radio club F8KGL (aka. Vauréal Amitié Radio)
+
+*Français*  
+Le BAVAR est un pojet radioamateur d'écoute de balise radioamateur, dans le but de relver les niveaux de signal reçus (CW, FM, à définir), et les correler aux études de phénomènes de propagation
+
+Ce projet est mené par le club radioamateur F8KGL (Vauréal Amitié Radio)
+
+##POC
+
+
+##Specifications
+
+
+
+
+
+73's - Fabrice, F4BJH
